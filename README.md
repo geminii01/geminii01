@@ -1,7 +1,7 @@
 ### 👋 Introduction
 Hello, my name is **Jae-min Hong**.<br>I majored in **_Industrial Management Engineering_** and I'm interested in ***large language models*** and ***AI education***.
 
-- [2026.03 - Present] 실습 코치 | S 제조사 DX AI Essential Plus 과정
+- [2026.03 - 2026.11] 실습 코치 | S 제조사 DX AI Essential Plus 과정
 - [2025.09 - 2025.12] Upstage AI Ambassador
 - [2025.04 - 2025.04] Completed | [5-day Gen AI Intensive Course with Google](https://www.kaggle.com/competitions/gen-ai-intensive-course-capstone-2025q1)
 - [2025.01 - 2025.03] Contributor | [LangChain-OpenTutorial](https://github.com/LangChain-OpenTutorial)
